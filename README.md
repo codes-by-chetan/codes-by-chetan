@@ -44,31 +44,6 @@ I enjoy working across the stack — from polished frontend experiences to backe
 
 ---
 
-## 🕹️ Arcade Contribution Grid
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codes-by-chetan/codes-by-chetan/output/galaga-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codes-by-chetan/codes-by-chetan/output/galaga-contribution-graph.svg" />
-    <img alt="Galaga contribution graph" src="https://raw.githubusercontent.com/codes-by-chetan/codes-by-chetan/output/galaga-contribution-graph-dark.svg" width="100%" />
-  </picture>
-  <br />
-  <sub>🚀 <b>Galaga Mode</b> — a fighter ship blasting through my live GitHub contribution grid, auto-updated daily via GitHub Actions.</sub>
-</p>
-
-<details>
-  <summary><b>👻 Bonus: Play Pac-Man on my contribution grid</b></summary>
-  <br />
-  <p align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codes-by-chetan/codes-by-chetan/output/pacman-contribution-graph-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codes-by-chetan/codes-by-chetan/output/pacman-contribution-graph.svg" />
-      <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/codes-by-chetan/codes-by-chetan/output/pacman-contribution-graph-dark.svg" width="100%" />
-    </picture>
-  </p>
-</details>
-
----
 
 ## 🚀 Live Production Ecosystem
 
@@ -301,12 +276,12 @@ Self-hosted, **GitHub-backed JSON document database** with TypeScript SDK (`@git
 ## 📊 GitHub Activity & Late-Night Coding
 
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="98%" alt="Profile Details" />
+  <img src="https://raw.githubusercontent.com/codes-by-chetan/codes-by-chetan/main/profile-summary-card-output/tokyonight/0-profile-details.svg" width="98%" alt="Profile Details" />
 </p>
 
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="48%" alt="GitHub Stats" />
-  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="48%" alt="Productive Time (IST)" />
+  <img src="https://raw.githubusercontent.com/codes-by-chetan/codes-by-chetan/main/profile-summary-card-output/tokyonight/3-stats.svg" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/codes-by-chetan/codes-by-chetan/main/profile-summary-card-output/tokyonight/4-productive-time.svg" width="48%" alt="Productive Time (IST)" />
 </p>
 
 <p align="center">
@@ -345,6 +320,32 @@ Self-hosted, **GitHub-backed JSON document database** with TypeScript SDK (`@git
 ⚙️ I'm fascinated by **protocols, real-time communication, system internals, browser automation, and performance**.
 
 🌙 A suspicious amount of my best code gets written late at night.
+
+---
+
+## 🕹️ Arcade Contribution Grid
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codes-by-chetan/codes-by-chetan/output/galaga-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codes-by-chetan/codes-by-chetan/output/galaga-contribution-graph.svg" />
+    <img alt="Galaga contribution graph" src="https://raw.githubusercontent.com/codes-by-chetan/codes-by-chetan/output/galaga-contribution-graph-dark.svg" width="100%" />
+  </picture>
+  <br />
+  <sub>🚀 <b>Galaga Mode</b> — a fighter ship blasting through my live GitHub contribution grid, auto-updated daily via GitHub Actions.</sub>
+</p>
+
+<details>
+  <summary><b>👻 Bonus: Play Pac-Man on my contribution grid</b></summary>
+  <br />
+  <p align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codes-by-chetan/codes-by-chetan/output/pacman-contribution-graph-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codes-by-chetan/codes-by-chetan/output/pacman-contribution-graph.svg" />
+      <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/codes-by-chetan/codes-by-chetan/output/pacman-contribution-graph-dark.svg" width="100%" />
+    </picture>
+  </p>
+</details>
 
 ---
 
