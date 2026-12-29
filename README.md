@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,45:4c1d95,100:2563eb&height=200&section=header&text=Chetan%20Mohite&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Systems%20%26%20DevTools%20%7C%20Agentic%20AI&descSize=16&descAlignY=58&animation=fadeIn" alt="Chetan Mohite Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,45:4c1d95,100:2563eb&height=200&section=header&text=Chetan%20Mohite&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Systems%20and%20DevTools%20%7C%20Agentic%20AI&descSize=16&descAlignY=58&animation=fadeIn" alt="Chetan Mohite Header Banner" />
 </div>
 
 <p align="center">
