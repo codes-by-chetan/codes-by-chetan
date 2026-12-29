@@ -168,17 +168,17 @@ Self-hosted, **GitHub-backed JSON document database** with TypeScript SDK (`@git
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,angular,ts,tailwind,materialui,nodejs,express,dotnet,fastapi,django&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,angular,ts,tailwind,materialui,nodejs,express,dotnet,fastapi,django&theme=light" />
-    <img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,tailwind,materialui,nodejs,express,dotnet,fastapi,django&theme=dark" alt="Frontend and Backend Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Cangular%2Cts%2Ctailwind%2Cmaterialui%2Cnodejs%2Cexpress%2Cdotnet%2Cfastapi%2Cdjango&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Cangular%2Cts%2Ctailwind%2Cmaterialui%2Cnodejs%2Cexpress%2Cdotnet%2Cfastapi%2Cdjango&theme=light" />
+    <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Cangular%2Cts%2Ctailwind%2Cmaterialui%2Cnodejs%2Cexpress%2Cdotnet%2Cfastapi%2Cdjango&theme=dark" alt="Frontend and Backend Stack" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,firebase,git,github,githubactions,docker,azure,electron,vite,redux&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,firebase,git,github,githubactions,docker,azure,electron,vite,redux&theme=light" />
-    <img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,firebase,git,github,githubactions,docker,azure,electron,vite,redux&theme=dark" alt="Data, Tools and Platform Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Cmongodb%2Csqlite%2Cfirebase%2Cgit%2Cgithub%2Cgithubactions%2Cdocker%2Cazure%2Celectron%2Cvite%2Credux&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres%2Cmongodb%2Csqlite%2Cfirebase%2Cgit%2Cgithub%2Cgithubactions%2Cdocker%2Cazure%2Celectron%2Cvite%2Credux&theme=light" />
+    <img src="https://skillicons.dev/icons?i=postgres%2Cmongodb%2Csqlite%2Cfirebase%2Cgit%2Cgithub%2Cgithubactions%2Cdocker%2Cazure%2Celectron%2Cvite%2Credux&theme=dark" alt="Data, Tools and Platform Stack" />
   </picture>
 </p>
 
